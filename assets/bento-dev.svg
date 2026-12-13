@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT BENTO CARD: TERMINAL WHOAMI -->
+  <rect x="2" y="2" width="468" height="281" rx="16" fill="url(#bgCard)" stroke="url(#borderGlow)" stroke-width="1.2"/>
+  <!-- Window Header -->
+  <rect x="2" y="2" width="468" height="36" rx="16" fill="#162033" fill-opacity="0.7"/>
+  <line x1="2" y1="38" x2="470" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5" fill="#F43F5E"/>
+  <circle cx="38" cy="20" r="5" fill="#F59E0B"/>
+  <circle cx="54" cy="20" r="5" fill="#10B981"/>
+  <text x="236" y="24" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">bahrul@dev  —  profile.json</text>
+
+  <!-- Terminal JSON Content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <text x="24" y="68" fill="#64748B">1</text>
+    <text x="46" y="68" fill="#94A3B8">{</text>
+
+    <text x="24" y="94" fill="#64748B">2</text>
+    <text x="64" y="94" fill="#38BDF8">"name"</text>
+    <text x="114" y="94" fill="#94A3B8">:</text>
+    <text x="128" y="94" fill="#E2E8F0">"Bahrul Ulum"</text>
+    <text x="233" y="94" fill="#94A3B8">,</text>
+
+    <text x="24" y="120" fill="#64748B">3</text>
+    <text x="64" y="120" fill="#38BDF8">"role"</text>
+    <text x="114" y="120" fill="#94A3B8">:</text>
+    <text x="128" y="120" fill="#A78BFA">"Full-Stack Web Developer"</text>
+    <text x="328" y="120" fill="#94A3B8">,</text>
+
+    <text x="24" y="146" fill="#64748B">4</text>
+    <text x="64" y="146" fill="#38BDF8">"major"</text>
+    <text x="122" y="146" fill="#94A3B8">:</text>
+    <text x="136" y="146" fill="#E2E8F0">"Informatics — ITSNU Pekalongan"</text>
+    <text x="380" y="146" fill="#94A3B8">,</text>
+
+    <text x="24" y="172" fill="#64748B">5</text>
+    <text x="64" y="172" fill="#38BDF8">"stack"</text>
+    <text x="122" y="172" fill="#94A3B8">:</text>
+    <text x="136" y="172" fill="#34D399">["Laravel", "Vue", "JS", "MySQL"]</text>
+    <text x="388" y="172" fill="#94A3B8">,</text>
+
+    <text x="24" y="198" fill="#64748B">6</text>
+    <text x="64" y="198" fill="#38BDF8">"origin"</text>
+    <text x="130" y="198" fill="#94A3B8">:</text>
+    <text x="144" y="198" fill="#E2E8F0">"Indonesia"</text>
+    <text x="234" y="198" fill="#94A3B8">,</text>
+
+    <text x="24" y="224" fill="#64748B">7</text>
+    <text x="64" y="224" fill="#38BDF8">"status"</text>
+    <text x="130" y="224" fill="#94A3B8">:</text>
+    <text x="144" y="224" fill="#38BDF8">"Open to Collaborate"</text>
+
+    <text x="24" y="250" fill="#64748B">8</text>
+    <text x="46" y="250" fill="#94A3B8">}</text>
+  </g>
+
+  <!-- RIGHT BENTO CARD: CORE CAPABILITIES -->
+  <rect x="486" y="2" width="412" height="281" rx="16" fill="url(#bgCard)" stroke="url(#borderGlow)" stroke-width="1.2"/>
+
+  <!-- Card Header + Status Pill -->
+  <text x="512" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4">CORE CAPABILITIES</text>
+  <rect x="752" y="17" width="122" height="24" rx="12" fill="url(#pillBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="766" cy="29" r="3.5" fill="#10B981"/>
+  <text x="777" y="33" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600">ACTIVE BUILDER</text>
+
+  <!-- Skill Bar 1 -->
+  <text x="512" y="76" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Full-Stack Web Engineering</text>
+  <text x="872" y="76" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">92%</text>
+  <rect x="512" y="86" width="360" height="8" rx="4" fill="#1E293B"/>
+  <rect x="512" y="86" width="331" height="8" rx="4" fill="url(#barGrad)"/>
+
+  <!-- Skill Bar 2 -->
+  <text x="512" y="128" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Backend Architecture &amp; API</text>
+  <text x="872" y="128" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">88%</text>
+  <rect x="512" y="138" width="360" height="8" rx="4" fill="#1E293B"/>
+  <rect x="512" y="138" width="316" height="8" rx="4" fill="url(#barGrad)"/>
+
+  <!-- Skill Bar 3 -->
+  <text x="512" y="180" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Database Design &amp; Optimization</text>
+  <text x="872" y="180" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">86%</text>
+  <rect x="512" y="190" width="360" height="8" rx="4" fill="#1E293B"/>
+  <rect x="512" y="190" width="310" height="8" rx="4" fill="url(#barGrad)"/>
+
+  <!-- Skill Bar 4 -->
+  <text x="512" y="232" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Responsive UI/UX &amp; Frontend</text>
+  <text x="872" y="232" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">85%</text>
+  <rect x="512" y="242" width="360" height="8" rx="4" fill="#1E293B"/>
+  <rect x="512" y="242" width="306" height="8" rx="4" fill="url(#barGrad)"/>
+</svg>
